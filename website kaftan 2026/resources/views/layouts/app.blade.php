@@ -67,9 +67,7 @@
                             @csrf
                             <button type="submit" class="hover:text-terracotta transition-colors uppercase tracking-[0.2em]">Logout</button>
                         </form>
-                    @else
-                        <a href="{{ route('login') }}" class="hover:text-terracotta transition-colors">Login</a>
-                        <a href="{{ route('register') }}" class="px-5 py-2.5 bg-stone-900 text-white rounded-full hover:bg-terracotta transition-colors shadow-lg shadow-stone-900/10">Join</a>
+                   
                     @endauth
                 </div>
 
